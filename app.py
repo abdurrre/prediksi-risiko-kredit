@@ -75,8 +75,9 @@ with st.form("form_prediksi"):
         rumah = st.selectbox(
             "Status Kepemilikan Rumah", ["RENT", "OWN", "MORTGAGE", "OTHER"]
         )
-        masa_kerja_kosong = st.checkbox(
-            "Lama Masa Kerja tidak diketahui (gunakan imputasi median)"
+       masa_kerja_kosong = st.checkbox(
+            "Masa kerja tidak diketahui",
+            help="Jika dicentang, nilai akan diisi otomatis menggunakan imputasi median dari data latih.",
         )
         masa_kerja = st.number_input(
             "Lama Masa Kerja (tahun)",
@@ -105,7 +106,8 @@ with st.form("form_prediksi"):
             "Nominal Pinjaman", min_value=1.0, value=10000.0, step=500.0
         )
         suku_bunga_kosong = st.checkbox(
-            "Suku Bunga tidak diketahui (gunakan imputasi median)"
+            "Suku bunga tidak diketahui",
+            help="Jika dicentang, nilai akan diisi otomatis menggunakan imputasi median dari data latih.",
         )
         suku_bunga = st.number_input(
             "Suku Bunga (%)",
