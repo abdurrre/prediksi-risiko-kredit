@@ -75,7 +75,7 @@ with st.form("form_prediksi"):
         rumah = st.selectbox(
             "Status Kepemilikan Rumah", ["RENT", "OWN", "MORTGAGE", "OTHER"]
         )
-       masa_kerja_kosong = st.checkbox(
+        masa_kerja_kosong = st.checkbox(
             "Masa kerja tidak diketahui",
             help="Jika dicentang, nilai akan diisi otomatis menggunakan imputasi median dari data latih.",
         )
